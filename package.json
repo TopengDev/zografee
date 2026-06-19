@@ -1,0 +1,11 @@
+{
+  "name": "zografee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "zografee engine — Satori render path (text/layout-led content)",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "satori": "^0.26.0"
+  }
+}

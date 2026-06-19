@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# secrets
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# engine-only publish — exclude job outputs (generated content, scraped Dribbble/Behance refs,
+# client/personal images) + accumulated personal taste data (privacy + copyright)
+jobs/
+ledger/decisions.jsonl
+judge/profile.json
